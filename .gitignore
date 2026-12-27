@@ -1,0 +1,39 @@
+# Local machine configuration and calibration
+.env
+.env.*
+*.local.*
+**/config/*.yaml
+!**/config/*.example.yaml
+!**/config/robotiq_controllers.yaml
+*.pem
+*.key
+# ROS 2 and Python artifacts
+build/
+install/
+log/
+logs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+# Captured data and derived artifacts
+*joint*.json
+*joint*.yaml
+*.db3*
+*.mcap
+*.bag
+*.h5
+*.hdf5
+*.pickle
+*.pkl
+*.np[yz]
+*.mp4
+*.mov
+*.zip
+*.tar*
+recordings/
+datasets/
+franka_outputs/
