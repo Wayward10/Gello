@@ -1,0 +1,17 @@
+LEFT:
+  namespace: "left"
+  robot_ip: "left.invalid"
+  arm_id: "fr3"
+  load_gripper: false
+  use_fake_hardware: true
+  fake_sensor_commands: false
+  com_port: "/dev/GELLO_LEFT"
+
+RIGHT:
+  namespace: "right"
+  robot_ip: "right.invalid"
+  arm_id: "fr3"
+  load_gripper: false
+  use_fake_hardware: true
+  fake_sensor_commands: false
+  com_port: "/dev/GELLO_RIGHT"

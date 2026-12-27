@@ -1,0 +1,14 @@
+LEFT:
+  namespace: "left"
+  robot_ip: "left.invalid"
+  publish_rate: 500.0
+  model_control: true
+  joint_space: True
+
+
+RIGHT:
+  namespace: "right"
+  robot_ip: "right.invalid"
+  publish_rate: 500.0
+  model_control: true
+  joint_space: True

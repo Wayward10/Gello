@@ -1,0 +1,20 @@
+LEFT:
+  com_port: "GELLO_LEFT"
+  namespace: "left"
+  num_joints: 6
+  joint_signs: [1, 1, -1, 1, 1, 1]
+  gripper: true
+  best_offsets: []  # Set one measured offset per joint
+  gripper_range_rad: []  # Set measured endpoints
+  publish_rate: 125.0
+
+
+RIGHT:
+  com_port: "GELLO_RIGHT"
+  namespace: "right"
+  num_joints: 6
+  joint_signs: [1, 1, -1, 1, 1, 1]
+  gripper: true
+  best_offsets: []  # Set one measured offset per joint
+  gripper_range_rad: []  # Set measured endpoints
+  publish_rate: 125.0

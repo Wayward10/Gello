@@ -1,0 +1,6 @@
+WEBSOCKET_CLIENT:
+  url: "ws://policy.invalid:8000"
+  publish_rate: 60.0
+  mode: "joint"
+  connection_timeout: 5.0
+  use_hardware_camera: false

@@ -1,0 +1,13 @@
+left:
+  device_port: "/dev/GRIPPER_LEFT"
+  baudrate: 115200
+  gripper_id: 1
+  max_position: 100.0
+  max_force: 100.0
+
+right:
+  device_port: "/dev/GRIPPER_RIGHT"
+  baudrate: 115200
+  gripper_id: 1
+  max_position: 100.0
+  max_force: 100.0

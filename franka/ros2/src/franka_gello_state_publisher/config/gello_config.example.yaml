@@ -1,0 +1,19 @@
+"GELLO_LEFT":
+  side: "gello_A"
+  num_joints: 7
+  namespace: "left"
+  joint_signs: [1, 1, 1, 1, 1, -1, 1]
+  gripper: true
+  best_offsets: []  # Set one measured offset per joint
+  gripper_range_rad: []  # Set measured endpoints
+  com_port: "/dev/GELLO_LEFT"
+
+"GELLO_RIGHT":
+  side: "gello_B"
+  namespace: "right"
+  num_joints: 7
+  joint_signs: [1, 1, 1, 1, 1, -1, 1]
+  gripper: true
+  best_offsets: []  # Set one measured offset per joint
+  gripper_range_rad: []  # Set measured endpoints
+  com_port: "/dev/GELLO_RIGHT"

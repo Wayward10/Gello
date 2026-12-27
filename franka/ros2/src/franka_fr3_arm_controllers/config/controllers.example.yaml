@@ -1,0 +1,143 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 1000 # 1000Hz
+
+    joint_incremental_controller:
+      type: franka_fr3_arm_controllers/JointIncrementalController
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    franka_robot_state_broadcaster:
+      type: franka_robot_state_broadcaster/FrankaRobotStateBroadcaster
+
+# 为命名空间化的控制器管理器提供显式参数（避免在有命名空间时匹配失败）
+/left/controller_manager:
+  ros__parameters:
+    update_rate: 1000
+    joint_incremental_controller:
+      type: franka_fr3_arm_controllers/JointIncrementalController
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    franka_robot_state_broadcaster:
+      type: franka_robot_state_broadcaster/FrankaRobotStateBroadcaster
+
+/right/controller_manager:
+  ros__parameters:
+    update_rate: 1000
+    joint_incremental_controller:
+      type: franka_fr3_arm_controllers/JointIncrementalController
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    franka_robot_state_broadcaster:
+      type: franka_robot_state_broadcaster/FrankaRobotStateBroadcaster
+
+joint_incremental_controller:
+  ros__parameters:
+    k_alpha: 0.1 #0.99
+    # k_gains:
+    #   - 240.0
+    #   - 240.0
+    #   - 240.0
+    #   - 240.0
+    #   - 100.0
+    #   - 60.0
+    #   - 20.0
+    k_gains:
+      - 60.0
+      - 60.0
+      - 60.0
+      - 60.0
+      - 40.0
+      - 20.0
+      - 8.0
+    d_gains:
+      - 20.0
+      - 20.0
+      - 20.0
+      - 10.0
+      - 10.0
+      - 10.0
+      - 5.0
+    # d_gains:
+    #   - 8.0
+    #   - 8.0
+    #   - 8.0
+    #   - 4.0
+    #   - 4.0
+    #   - 4.0
+    #   - 2.0
+    # Gello状态控制参数
+    # Home位置关节角度（弧度）
+    home_angles:
+      - 0.0     # 关节1
+      - -0.785  # 关节2 (-45度)
+      - 0.0     # 关节3
+      - -2.356  # 关节4 (-135度)
+      - 0.0     # 关节5
+      - 1.571   # 关节6 (90度)
+      - -0.785   # 关节7 (45度)
+    # 夹爪双击检测参数
+    double_tap_timeout: 0.5    # 双击超时时间（秒）
+    # 控制模式：teleop（Gello遥操作）或 inference（模型推理，参考 UR5eNode 的 model_control）
+    control_mode: "inference"
+
+/left/joint_incremental_controller:
+  ros__parameters:
+    k_alpha: 0.1
+    k_gains:
+      - 60.0
+      - 60.0
+      - 60.0
+      - 60.0
+      - 40.0
+      - 20.0
+      - 8.0
+    d_gains:
+      - 20.0
+      - 20.0
+      - 20.0
+      - 10.0
+      - 10.0
+      - 10.0
+      - 5.0
+    home_angles:
+      - 0.0
+      - -0.785
+      - 0.0
+      - -2.356
+      - 0.0
+      - 1.571
+      - -0.785
+    double_tap_timeout: 0.5
+    control_mode: "inference"
+
+/right/joint_incremental_controller:
+  ros__parameters:
+    k_alpha: 0.1
+    k_gains:
+      - 60.0
+      - 60.0
+      - 60.0
+      - 60.0
+      - 40.0
+      - 20.0
+      - 8.0
+    d_gains:
+      - 20.0
+      - 20.0
+      - 20.0
+      - 10.0
+      - 10.0
+      - 10.0
+      - 5.0
+    home_angles:
+      - 0.0
+      - -0.785
+      - 0.0
+      - -2.356
+      - 0.0
+      - 1.571
+      - -0.785
+    double_tap_timeout: 0.5
+    control_mode: "inference"
